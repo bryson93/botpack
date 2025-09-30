@@ -20,13 +20,13 @@
   },
   "commandDisabled": [],
   "eventDisabled": [],
-  "BOTNAME": "Luna Belle",
-  "PREFIX": "?",
+  "BOTNAME": "Bryson bot",
+  "PREFIX": "*",
   "ADMINBOT": [
-    "61550941044179"
+    "61578130127315"
   ],
   "DESIGN": {
-    "Title": "Belle Boty",
+    "Title": "test",
     "Theme": "Hacker",
     "Admin": "Mart John Labaco",
     "Setup": {
